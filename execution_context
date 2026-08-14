@@ -1,0 +1,8 @@
+let salary=15000;
+
+function totalsalary(increment){
+    return salary+increment;
+}
+
+let overallsalary=totalsalary(5000);
+console.log(overallsalary);
