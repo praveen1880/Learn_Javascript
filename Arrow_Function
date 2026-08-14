@@ -1,0 +1,21 @@
+//let cricket=()=>console.log("Today is a cricket match");
+//cricket();
+
+//How to pass parameters in arrow function
+
+let marvel=(superhero)=>console.log(`My favorite superhero is ${superhero}`);
+marvel("Thor");
+
+let DC=(superhero1, superhero2)=>console.log(`My favorite superheroes are ${superhero1} ${superhero2}`);
+DC("Batman","Superman");
+
+//How to print multiple lines in arrow function
+
+let youtube=()=>{
+    console.log("Most popular social media platform");
+    console.log("Youtube is the best platform for learning");
+    console.log("Most of the people professionally use youtube");
+    console.log("creators are earning a lot of money from youtube");
+    console.log("world-wide audience is watching youtube");
+}
+youtube();
